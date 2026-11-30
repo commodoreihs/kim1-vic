@@ -11,7 +11,7 @@ the provided `kimvic.jed`.
 
 The EEPROM only needs to contain the Commodore VIC-20 character ROM, available
 from: 
-http://www.zimmers.net/anonftppub/cbm/firmware/computers/vic30/characters.901460-03.bin
+http://www.zimmers.net/anonftp/pub/cbm/firmware/computers/vic20/characters.901460-03.bin
  
 I used minipro, so these commands might be helpful. Otherwise, use whatever
 tooling you prefer.
