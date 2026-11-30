@@ -1,0 +1,42 @@
+GAL22V10
+KIMVIC
+
+nPH1  nPH2  KCLK2 KRW    KA15   KA14   VA13  VA12 VA11 VA10    NC      GND
+NC    DECEN nROM  nSRAM  nCRAM  nMEMOE nMEMWE VRW CSW  nDBUFOE NC      VCC
+
+DECEN     = KA14 * /KA15
+
+/nROM     = /VA13 * /VA12 * /nPH1 + /VA13 * /VA12 * /nPH2 * KA14 * /KA15
+
+/nSRAM    = VA13 * /nPH1 + VA13 * /nPH2 * KA14 * /KA15
+
+/nCRAM    = /nPH1 + /nPH2 * KA14 * /KA15 * /VA13 * VA12 * /VA11 * VA10
+
+/nMEMOE   = /nPH1 + /nPH2 * KRW
+
+/nMEMWE   = /nPH2 * KCLK2 * KA14 * /KA15 * /KRW
+
+/VRW      = /nPH2 * KA14 * /KA15 * /KRW
+
+CSW       = /nPH2 * KA14 * /KA15 * /VA13 * VA12 * /VA11 * VA10
+
+/nDBUFOE  = KA14 * /KA15 * KRW * nPH1 + KA14 * /KA15 * KRW * KCLK2 + KA14 * /KA15 * /KRW * /nPH2
+
+DESCRIPTION
+
+KIM-1 MOS6560 video expansion board glue
+
+Pin  1 nPH1    6560 Pphi1 via 74HCT14 (inverted)
+Pin  2 nPH2    6560 Pphi2 via 74HCT14 (inverted)
+Pin  3 KCLK2   KIM expansion U (CPU phi2, buffered)
+Pin  4 KRW     KIM expansion V (R/W, high = read)
+Pin  5 KA15    KIM expansion T
+Pin  6 KA14    KIM expansion S
+Pin  7-10      VA13-VA10 (VIC address bus)
+Pin 14 DECEN   high = KIM U4 74145 deselected ($4000-$7FFF)
+Pin 15-17      char ROM, screen SRAM, color SRAM chip enables
+Pin 18 nMEMOE  shared /OE for U8, U9, U10
+Pin 19 nMEMWE  shared /WE for U9, U10 (waits for KCLK2)
+Pin 20 VRW     6560 R/W
+Pin 21 CSW     74HC4066 control, color nibble path
+Pin 22 nDBUFOE KIM data buffer /OE (reads stretched to end of CPU phi2)

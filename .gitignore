@@ -1,0 +1,23 @@
+# KiCad
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+\#auto_saved_files\#
+_autosave-*
+
+# Gerber exports (the zipped sets live in fab/)
+hardware/**/gerbers/
+
+# Firmware build outputs and the copyrighted character ROM
+firmware/*.bin
+firmware/*.lst
+
+# Galette reports
+gal/*.chp
+gal/*.fus
+gal/*.pin
+
+# macOS
+.DS_Store
+__MACOSX/
