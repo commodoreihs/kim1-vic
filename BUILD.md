@@ -17,7 +17,7 @@ I used minipro, so these commands might be helpful. Otherwise, use whatever
 tooling you prefer.
 
     minipro -p ATF22V10C -w gal/kimvic.jed
-    minipro -p AT28C64B -w characters.901460-03.bin
+    minipro -p AT28C64B -s -w characters.901460-03.bin
 
 **Optional:**
 If you want to use the example demo programs I showed in the YouTube videos,
