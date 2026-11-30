@@ -19,7 +19,7 @@ contains everything you should need.
 Needs [64tass](https://sourceforge.net/projects/tass64/) and a VIC-20
 character ROM dump saved here as `chargen-901460-03.bin`. 
 The character ROM is available from
-www.zimmers.net/anonftp/pub/cbm/firmware/computers/vic30/characters.901460-03.bin
+www.zimmers.net/anonftp/pub/cbm/firmware/computers/vic20/characters.901460-03.bin
 
     64tass --nostart -q -o code.bin -L code.lst build.asm
     64tass --nostart -q -o kimvic_eeprom.bin image.asm
