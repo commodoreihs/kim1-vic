@@ -42,4 +42,6 @@ This board was featured in two YouTube videos:
 
 ## License
 
-Hardware: CERN-OHL-P v2. Firmware and GAL code: MIT.
+Copyright 2026 Dave McMurtrie.
+Hardware (hardware/, fab/, docs/): CERN-OHL-P v2, see LICENSE-HARDWARE.
+Firmware and GAL code (firmware/, gal/): MIT, see LICENSE.
