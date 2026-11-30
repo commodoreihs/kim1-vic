@@ -24,7 +24,7 @@ This board was featured in two YouTube videos:
 | $4000-$4FFF | VIC-20 character ROM |
 | $5000-$500F | VIC registers |
 | $5400-$57FF | Color RAM |
-| $6000-$7DFF | unused |
+| $6000-$7DFF | Free RAM |
 | $7E00-$7FFF | Screen RAM |
 
 ## What's here
@@ -42,6 +42,5 @@ This board was featured in two YouTube videos:
 
 ## License
 
-Copyright 2026 Dave McMurtrie.
-Hardware (hardware/, fab/, docs/): CERN-OHL-P v2, see LICENSE-HARDWARE.
-Firmware and GAL code (firmware/, gal/): MIT, see LICENSE.
+- Hardware (`hardware/`, `fab/`, `docs/`): CERN-OHL-P v2, see `LICENSE-HARDWARE`.
+- Firmware and GAL code (`firmware/`, `gal/`): MIT, see `LICENSE`.
